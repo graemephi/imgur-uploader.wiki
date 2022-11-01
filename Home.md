@@ -1,6 +1,6 @@
 Welcome to the imgur-uploader wiki!
 
-Google requires a privacy policy for extensions now! This makes sense. This extension doesn't really do anything that warrants one, but because it can interact imgur accounts, it has to have one. So here go:
+Google requires a privacy policy for extensions now! This makes sense. This extension doesn't really do anything that warrants one, but because it can interact with imgur accounts, it has to have one. So here go:
 
 # Privacy Policy
 
